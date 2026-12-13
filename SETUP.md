@@ -29,6 +29,14 @@ To follow this course, you need:
 
 ## 2. Installing Node.js & npm (Using NVM)
 
+> **New to the Terminal? Read This First!**
+> A **terminal** (also called a command line or shell) is just a text window where you type short commands instead of clicking buttons.
+> - **On Windows:** Press the `Windows` key, type **`PowerShell`**, and click **Windows PowerShell**.
+> - **On macOS:** Press `Cmd + Space`, type **`Terminal`**, and press `Enter`.
+> - **Inside VS Code:** Press `` Ctrl + ` `` (backtick) to open a terminal right inside your editor.
+>
+> *Tip: When you see a command like `node -v`, copy and paste it into the terminal and press `Enter` to run it.*
+
 While JavaScript was born in the browser, modern JavaScript development (transpilation, testing, bundling, runtime execution) relies heavily on **Node.js** and its package manager **npm**.
 
 We strongly recommend installing Node.js via a **Node Version Manager (nvm)** rather than direct system installers. This allows you to switch between Node versions effortlessly and avoids permission issues (`EACCES`) when installing global packages.

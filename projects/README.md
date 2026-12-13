@@ -12,9 +12,10 @@ Each mini-project is designed to be completed **right after** you finish its cor
 |:---:|:---|:---|:---|:---|:---|
 | **1** | **Basic Calculator** | Phase 1 (Day 05) | Variables, operators, conditionals, functions, strings | Node.js / Browser | [phase-1-basic-calculator.md](phase-1-basic-calculator.md) |
 | **2** | **Student Management System** | Phase 2 (Day 10) | Arrays, objects, `map`, `filter`, `reduce`, destructuring | Node.js | [phase-2-student-management-system.md](phase-2-student-management-system.md) |
-| **3** | **Weather App (Async + API)** | Phase 4 (Day 22) | Promises, `async`/`await`, `fetch()`, `try`/`catch`, fallback data | Node.js 20+ / Browser | [phase-3-weather-app.md](phase-3-weather-app.md) |
-| **4** | **Interactive To-Do App** | Phase 5 (Day 27) | DOM manipulation, event delegation, `localStorage`, error handling | Browser (HTML/CSS/JS) | [phase-4-interactive-todo-app.md](phase-4-interactive-todo-app.md) |
-| **5** | **TaskMaster Pro (Capstone)** | Phase 6 (Day 31) | PubSub state store, ES modules, drag-and-drop, Vite, Vitest | Browser + Vite | [Day 31 Architecture](../DAY-31%20Complete%20Real-World%20Project/1.%20Project%20Architecture%2C%20State%20Store%2C%20and%20ES%20Modules%20Design.md) |
+| **3** | **Library & Member Manager** | Phase 3 (Day 17) | Functions, closures, ES6 classes, `#private` fields, iterators | Node.js | [phase-3-library-manager-oop.md](phase-3-library-manager-oop.md) |
+| **4** | **Weather App (Async + API)** | Phase 4 (Day 22) | Promises, `async`/`await`, `fetch()`, `try`/`catch`, fallback data | Node.js 20+ / Browser | [phase-3-weather-app.md](phase-3-weather-app.md) |
+| **5** | **Interactive To-Do App** | Phase 5 (Day 27) | DOM manipulation, event delegation, `localStorage`, error handling | Browser (HTML/CSS/JS) | [phase-4-interactive-todo-app.md](phase-4-interactive-todo-app.md) |
+| **6** | **TaskMaster Pro (Capstone)** | Phase 6 (Day 31) | PubSub state store, ES modules, drag-and-drop, Vite, Vitest | Browser + Vite | [Day 31 Architecture](../DAY-31%20Complete%20Real-World%20Project/1.%20Project%20Architecture%2C%20State%20Store%2C%20and%20ES%20Modules%20Design.md) |
 
 ---
 

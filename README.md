@@ -117,9 +117,10 @@ Practice what you learn by building real programs after each phase! Visit the **
 |:---:|:---|:---|:---|:---|
 | **1** | **Basic Calculator** | Phase 1 (Day 05) | Variables, operators, conditionals, functions, strings | [phase-1-basic-calculator.md](projects/phase-1-basic-calculator.md) |
 | **2** | **Student Management System** | Phase 2 (Day 10) | Arrays, objects, `map`, `filter`, `reduce`, destructuring | [phase-2-student-management-system.md](projects/phase-2-student-management-system.md) |
-| **3** | **Weather App (Async + API)** | Phase 4 (Day 22) | Promises, `async`/`await`, `fetch()`, `try`/`catch`, mock fallback | [phase-3-weather-app.md](projects/phase-3-weather-app.md) |
-| **4** | **Interactive To-Do App** | Phase 5 (Day 27) | DOM manipulation, event delegation, `localStorage` | [phase-4-interactive-todo-app.md](projects/phase-4-interactive-todo-app.md) |
-| **5** | **TaskMaster Pro (Capstone)** | Phase 6 (Day 31) | PubSub state store, ES modules, drag-and-drop, Vite, Vitest | [Day 31 Architecture](DAY-31%20Complete%20Real-World%20Project/1.%20Project%20Architecture%2C%20State%20Store%2C%20and%20ES%20Modules%20Design.md) |
+| **3** | **Library & Member Manager** | Phase 3 (Day 17) | Functions, closures, ES6 classes, `#private` fields, iterators | [phase-3-library-manager-oop.md](projects/phase-3-library-manager-oop.md) |
+| **4** | **Weather App (Async + API)** | Phase 4 (Day 22) | Promises, `async`/`await`, `fetch()`, `try`/`catch`, mock fallback | [phase-3-weather-app.md](projects/phase-3-weather-app.md) |
+| **5** | **Interactive To-Do App** | Phase 5 (Day 27) | DOM manipulation, event delegation, `localStorage` | [phase-4-interactive-todo-app.md](projects/phase-4-interactive-todo-app.md) |
+| **6** | **TaskMaster Pro (Capstone)** | Phase 6 (Day 31) | PubSub state store, ES modules, drag-and-drop, Vite, Vitest | [Day 31 Architecture](DAY-31%20Complete%20Real-World%20Project/1.%20Project%20Architecture%2C%20State%20Store%2C%20and%20ES%20Modules%20Design.md) |
 
 ---
 
